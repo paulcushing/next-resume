@@ -412,7 +412,7 @@ export default function App() {
         </section>
 
         <footer className="mt-16 flex flex-wrap items-center justify-between gap-4 text-xs uppercase tracking-[0.3em] text-stone-400">
-          <span>Portfolio - Rails + React</span>
+          <span>Portfolio - Paul Cushing</span>
           <span>{new Date().getFullYear()}</span>
         </footer>
       </div>
