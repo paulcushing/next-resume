@@ -85,7 +85,7 @@ export default function App() {
       key: "learner",
       label: "Learner",
       summary:
-        "In CliftonStrengths, Learner is a theme about the joy of learning and continuous improvement. The process of getting better can be as motivating as the outcome.",
+        "According to CliftonStrengths, a Learner is about the joy of learning and continuous improvement. The process of getting better can be as motivating as the outcome.",
       signals: [
         "Quickly gets up to speed on new tools, domains, and systems",
         "Enjoys digging into documentation, patterns, and best practices",
@@ -97,7 +97,7 @@ export default function App() {
       key: "ideator",
       label: "Ideator (Ideation)",
       summary:
-        "CliftonStrengths calls this theme Ideation. It's about generating new ideas, making unexpected connections, and seeing interesting possibilities.",
+        "According to CliftonStrengths, Ideators generate new ideas, make unexpected connections, and see interesting possibilities.",
       signals: [
         "Connects dots between product, users, and technical options",
         "Generates multiple solutions before committing to one",
@@ -105,13 +105,13 @@ export default function App() {
         "Finds simpler or more elegant paths through complexity"
       ],
       note:
-        'I use "Ideator" here as shorthand for the CliftonStrengths "Ideation" theme.'
+        'I use "Ideator" here as shorthand for the CliftonStrengths "Ideation".'
     },
     strategist: {
       key: "strategist",
       label: "Strategist (Strategic)",
       summary:
-        "CliftonStrengths calls this theme Strategic. It's about recognizing patterns, weighing tradeoffs, and choosing a path forward with clarity.",
+        "According to CliftonStrengths, Strategists recognize patterns, weigh tradeoffs, and choose a path forward with clarity.",
       signals: [
         "Identifies the highest-leverage work and sequences it well",
         "Anticipates risks and plans practical mitigations",
@@ -119,7 +119,7 @@ export default function App() {
         "Clarifies goals and constraints before building"
       ],
       note:
-        'I use "Strategist" here as shorthand for the CliftonStrengths "Strategic" theme.'
+        'I use "Strategist" here as shorthand for the CliftonStrengths "Strategic".'
     }
   };
 
@@ -160,7 +160,7 @@ export default function App() {
         <header className="flex flex-col gap-12 pt-4">
           <div className="flex flex-col gap-6">
             <h1 className="text-4xl font-semibold leading-tight text-iceblue-200 sm:text-6xl">
-              <span className="sr-only">CliftonStrengths themes:</span>
+              <span className="sr-only">CliftonStrengths:</span>
               <button
                 type="button"
                 onClick={() => setOpenStrength(strengths.learner)}

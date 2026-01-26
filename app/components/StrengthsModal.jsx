@@ -41,7 +41,7 @@ export default function StrengthsModal({ open, strength, onClose }) {
         <div className="flex items-start justify-between gap-4 border-b border-charcoal-400/10 px-6 py-5">
           <div className="space-y-1">
             <p className="text-xs font-semibold uppercase tracking-[0.25em] text-muted-foreground">
-              CliftonStrengths theme
+              CliftonStrengths&trade;
             </p>
             <h2 className="text-xl font-semibold text-foreground sm:text-2xl">
               {strength.label}
