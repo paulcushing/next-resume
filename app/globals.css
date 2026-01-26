@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  /* ----------------------------
+   * Base Dark Surface
+   * ---------------------------- */
+  --color-charcoal-50: #f4f4f5;
+  --color-charcoal-100: #e4e4e7;
+  --color-charcoal-200: #cfcfd4;
+  --color-charcoal-300: #a9a9b0;
+  --color-charcoal-400: #7c7c85;
+  --color-charcoal-500: #222222;
+  --color-charcoal-600: #1e1e1e;
+  --color-charcoal-700: #191919;
+  --color-charcoal-800: #141414;
+  --color-charcoal-900: #0f0f0f;
+  --color-charcoal: #191919;
+
+  /* ----------------------------
+   * Primary Accent (Ice Blue)
+   * rgb(59, 149, 255)
+   * ---------------------------- */
+  --color-iceblue-50: #edf5ff;
+  --color-iceblue-100: #d6e9ff;
+  --color-iceblue-200: #add2ff;
+  --color-iceblue-300: #7fb8ff;
+  --color-iceblue-400: #5aa2ff;
+  --color-iceblue-500: #3b95ff;
+  --color-iceblue-600: #2f7fe6;
+  --color-iceblue-700: #2567bf;
+  --color-iceblue-800: #1d5199;
+  --color-iceblue-900: #143b73;
+  --color-iceblue: #3b95ff;
+
+  /* ----------------------------
+   * Semantic Aliases (Use These)
+   * ---------------------------- */
+  --color-background: #222222;
+  --color-foreground: #f9fafb;
+  --color-primary: #3b95ff;
+  --color-primary-foreground: #0b1220;
+  --color-muted: #2a2a2a;
+  --color-muted-foreground: #a1a1aa;
+
+  /* Typography */
+  --text-fluid-lg: clamp(1rem, 3vw, 1.6rem);
+
+  --animate-glow-pulse: ripple 3s ease-in-out 1;
+
+  @keyframes ripple {
+    0% {
+      transform: scale(1);
+      box-shadow:
+        0 0px 2px 0 rgba(0, 0, 0, 0.3),
+        0 0 0 0 rgba(59, 149, 255, 0.8);
+    }
+    50% {
+      transform: scale(1);
+      box-shadow:
+        0 30px 20px 0 rgba(0, 0, 0, 0.3),
+        0 0 40px 5px rgba(59, 149, 255, 0.8);
+    }
+    100% {
+      transform: scale(1);
+      box-shadow:
+        0 0px 2px 0 rgba(0, 0, 0, 0.3),
+        0 0 0 0 rgba(59, 149, 255, 0.9);
+    }
+  }
+}
+
+:root {
+  color: var(--color-foreground);
+  background-color: var(--color-background);
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
