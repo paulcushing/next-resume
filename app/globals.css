@@ -43,7 +43,9 @@
   --color-muted-foreground: #a1a1aa;
 
   /* Typography */
-  --text-fluid-lg: clamp(1rem, 3vw, 1.6rem);
+  --text-fluid-lg: clamp(1rem, 3vw, 1.4rem);
+  --text-fluid-xl: clamp(1rem, 3.2vw, 1.6rem);
+  --text-fluid-2xl: clamp(1.4rem, 2vw, 1.8rem);
 
   --animate-glow-pulse: ripple 3s ease-in-out 1;
 

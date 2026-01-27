@@ -159,7 +159,7 @@ export default function App() {
 
         <header className="flex flex-col gap-12 pt-4">
           <div className="flex flex-col gap-6">
-            <h1 className="text-4xl font-semibold leading-tight text-iceblue-200 sm:text-6xl">
+            <h1 className="text-fluid-2xl font-semibold leading-tight text-iceblue-200 sm:text-6xl">
               <span className="sr-only">CliftonStrengths:</span>
               <button
                 type="button"

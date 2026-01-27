@@ -16,7 +16,7 @@ export default function Header({ name = "Your Name" }) {
         </h1>
 
         <nav aria-label="Primary" className="w-full">
-          <ul className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-xl font-semibold text-iceblue-700/80">
+          <ul className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-fluid-xl font-semibold text-iceblue-700/80">
             <li>
               <a
                 href="#experience"
