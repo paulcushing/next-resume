@@ -7,7 +7,7 @@ That means `npm run build` produces a static site in the `out/` folder that you 
 
 ## Prereqs
 
-- Node.js 24 (run `nvm use` if you use nvm)
+- Node.js 24 (run `nvm use 24` if you use nvm)
 - npm (or your preferred package manager)
 
 ## Develop
