@@ -5,17 +5,22 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "eslint ."
   },
   "dependencies": {
-    "next": "^14.2.6",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.0.0",
-    "autoprefixer": "^10.4.19",
-    "postcss": "^8.4.38",
-    "tailwindcss": "^4.0.0"
+    "@tailwindcss/postcss": "^4.3.5",
+    "autoprefixer": "^10.7.1",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.1",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5"
+  },
+  "engines": {
+    "node": "24.x"
   }
 }
