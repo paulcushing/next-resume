@@ -7,7 +7,7 @@ That means `npm run build` produces a static site in the `out/` folder that you 
 
 ## Prereqs
 
-- Node.js 18.17+ (or newer)
+- Node.js 24 (run `nvm use` if you use nvm)
 - npm (or your preferred package manager)
 
 ## Develop
@@ -73,7 +73,7 @@ Note: if you deploy under a subpath (e.g. `https://user.github.io/repo/`), you m
 
 - `npm run dev`: start Next.js dev server
 - `npm run build`: build + export to `out/`
-- `npm run lint`: run lint checks
+- `npm run lint`: the existing script invokes `next lint`, which was removed in Next.js 16
 
 ## Notes
 
