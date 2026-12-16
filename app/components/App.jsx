@@ -186,7 +186,7 @@ export default function App() {
               </button>
             </h1>
             <p className="max-w-6xl text-fluid-lg text-iceblue-100">
-              I'm a software engineer who enjoys building web projects that help people. I like working close to the problem - figuring out what's confusing, slow, or broken, and then making it simpler and more useful. Most of my work lives on the web, where I've built and maintained backend systems, user-facing tools, and marketing-driven platforms with an eye toward clarity, reliability, and long-term maintainability. I care about writing good code, but I care just as much about whether what I'm building makes life easier for someone on the other side of the screen. I'm drawn to thoughtful teams, meaningful products, and work that values integrity over hype.
+              I&apos;m a software engineer who enjoys building web projects that help people. I like working close to the problem - figuring out what&apos;s confusing, slow, or broken, and then making it simpler and more useful. Most of my work lives on the web, where I&apos;ve built and maintained backend systems, user-facing tools, and marketing-driven platforms with an eye toward clarity, reliability, and long-term maintainability. I care about writing good code, but I care just as much about whether what I&apos;m building makes life easier for someone on the other side of the screen. I&apos;m drawn to thoughtful teams, meaningful products, and work that values integrity over hype.
             </p>
             <div className="flex flex-wrap gap-4">
               <a
@@ -341,7 +341,7 @@ export default function App() {
               Learning, architecting, and building with purpose.
             </h2>
             <p className="text-sm text-charcoal-900">
-              I'm interested in working with people who care about what they're
+              I&apos;m interested in working with people who care about what they&apos;re
               building and why it matters. I enjoy collaborating, learning
               together, and contributing in ways that make the work - and the
               world - better than it would be otherwise.
@@ -360,10 +360,10 @@ export default function App() {
             Contact
           </p>
           <h2 className="text-3xl font-semibold">
-            Let's talk about tech. Or life. Or both.
+            Let&apos;s talk about tech. Or life. Or both.
           </h2>
           <p className="max-w-2xl text-sm text-charcoal-800">
-            I'm always open to connecting with fellow engineers, designers,
+            I&apos;m always open to connecting with fellow engineers, designers,
             and curious minds. Whether you have a project in mind, want to
             discuss a potential role, or just feel like saying hello, drop me a
             line!

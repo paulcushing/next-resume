@@ -73,7 +73,7 @@ Note: if you deploy under a subpath (e.g. `https://user.github.io/repo/`), you m
 
 - `npm run dev`: start Next.js dev server
 - `npm run build`: build + export to `out/`
-- `npm run lint`: the existing script invokes `next lint`, which was removed in Next.js 16
+- `npm run lint`: run ESLint with Next.js Core Web Vitals rules
 
 ## Notes
 
